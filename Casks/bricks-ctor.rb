@@ -1,6 +1,6 @@
 cask "bricks-ctor" do
-  version "2.26.1"
-  sha256 "329776d1e718ea56d15078bf0aef1c2722944db916b311c1b004535cd6ac05b1"
+  version "2.26.2"
+  sha256 "b49f6019559d9f1d0877448b2c65d10ac4bce5513f5418fb6dedfc6e71980bf4"
 
   # Per-version mirror of the CDN build (re-hosted so downloads stay checksum-pinned);
   # livecheck below tracks the CDN release channel as the source of truth.
