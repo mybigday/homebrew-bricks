@@ -1,9 +1,9 @@
 cask "bricks-desktop-foundation" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.26.1"
-  sha256 arm:   "7a7412d598474b291b53e981e00f0afa15bb68847de8f9e2157cff301bc9bb41",
-         intel: "749e274eea72ef693772dc6486d5bf5ae3d861983ce254ea7d84480d479f628d"
+  version "2.26.2"
+  sha256 arm:   "a845edbe49806370d1f251a98deee5fe8b9b0bcbee93cefc257bc426cfe5ecf5",
+         intel: "0ac2c34bdbda9c3e389e03f69871a5ee833f95fb4816cdb72ae935daefd29c11"
 
   # Per-version mirror of the CDN build (re-hosted so downloads stay checksum-pinned);
   # livecheck below tracks the CDN release channel as the source of truth.
