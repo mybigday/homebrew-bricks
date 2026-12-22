@@ -1,6 +1,6 @@
 cask "bricks-ctor-beta" do
-  version "2.26.3-beta.3"
-  sha256 "cdc27c04ad337296bff679a2c90989752b2e88a955ccde0033a531a91dfaf3de"
+  version "2.26.3-beta.4"
+  sha256 "173aabb1dcc5d16eb172916ba900562ef926b63933f0ead5c3722c8d9a2c87d9"
 
   # Per-version mirror of the CDN beta build (re-hosted so downloads stay checksum-pinned);
   # livecheck below tracks the CDN beta channel as the source of truth.
