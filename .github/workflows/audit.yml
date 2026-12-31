@@ -1,11 +1,8 @@
 name: Audit casks
 
 on:
+  # No paths filter: audit is a required check, so a PR that skipped it could never merge.
   pull_request:
-    paths:
-      - "Casks/**"
-      - "scripts/**"
-      - ".github/workflows/audit.yml"
 
 permissions:
   contents: read
